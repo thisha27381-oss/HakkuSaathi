@@ -14,3 +14,16 @@ HakkuSaathi gives general legal information only. It is not legal advice and doe
 ## Author
 D. Thisha Sree, BBA LLB (Hons.), Chanakya University, Bengaluru
 AICW LinkedIn Fellowship, Cohort 2
+
+## Files
+- HakkuSaathi_Project_Report.pdf: full project report
+- HakkuSaathi_Project_PPT.pptx: presentation
+- HakkuSaathi_Project_Synopsis.pdf: one page summary
+- HakkuSaathi_Project_Implementation.pdf: step by step plan
+- HakkuSaathi_Answer_Set.xlsx: starter questions and answers (draft, not yet reviewed by a lawyer)
+- HakkuSaathi_Prototype.html: working prototype, open it in a browser
+- HakkuSaathi_Demo_Video.mp4: short demo of the prototype
+- Screenshot 1.jpg, Screenshot 2.jpg, Screenshot 3.jpg: prototype screenshots
+
+## Note
+The prototype and the demo video were made with AI assistance. All answers are drafts and have not been reviewed by a lawyer.
